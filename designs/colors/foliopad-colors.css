@@ -1,0 +1,87 @@
+/* FolioPad colors. Import once in the Angular app's src/styles.css.
+   Follows the device setting; set data-theme="light" or "dark" on <html> to override. */
+:root {
+  color-scheme: light;
+  --ground: #f5f7fb;
+  --surface: #ffffff;
+  --surface-sunken: #e9edf5;
+  --line: #d9dfea;
+  --line-strong: #7d889c;
+  --ink: #121a2e;
+  --ink-muted: #525d73;
+  --brand: #2348e8;
+  --brand-fill: #2348e8;
+  --brand-fill-hover: #1b39bd;
+  --brand-soft: #e5eafd;
+  --on-brand: #ffffff;
+  --cover: #2348e8;
+  --gain: #007a5e;
+  --gain-soft: #ddf3eb;
+  --loss: #c4320a;
+  --loss-soft: #fde9e1;
+  --warning: #8a5a00;
+  --warning-soft: #fbf0d3;
+  --chart-1: #2348e8;
+  --chart-2: #a8327f;
+  --chart-3: #8f7ae6;
+  --chart-4: #c28400;
+  --chart-5: #1b9cbc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --ground: #0f1524;
+    --surface: #182034;
+    --surface-sunken: #0a0e19;
+    --line: #2f3a54;
+    --line-strong: #7482a0;
+    --ink: #edf1fa;
+    --ink-muted: #a9b4ca;
+    --brand: #9fb1ff;
+    --brand-fill: #3f62f5;
+    --brand-fill-hover: #3354de;
+    --brand-soft: #212d5c;
+    --on-brand: #ffffff;
+    --cover: #2348e8;
+    --gain: #3ccb9f;
+    --gain-soft: #10362f;
+    --loss: #ff8a66;
+    --loss-soft: #43211a;
+    --warning: #e9b44c;
+    --warning-soft: #3a2d12;
+    --chart-1: #5b7bff;
+    --chart-2: #c9508f;
+    --chart-3: #a189ec;
+    --chart-4: #c98f12;
+    --chart-5: #1c9dbd;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #0f1524;
+  --surface: #182034;
+  --surface-sunken: #0a0e19;
+  --line: #2f3a54;
+  --line-strong: #7482a0;
+  --ink: #edf1fa;
+  --ink-muted: #a9b4ca;
+  --brand: #9fb1ff;
+  --brand-fill: #3f62f5;
+  --brand-fill-hover: #3354de;
+  --brand-soft: #212d5c;
+  --on-brand: #ffffff;
+  --cover: #2348e8;
+  --gain: #3ccb9f;
+  --gain-soft: #10362f;
+  --loss: #ff8a66;
+  --loss-soft: #43211a;
+  --warning: #e9b44c;
+  --warning-soft: #3a2d12;
+  --chart-1: #5b7bff;
+  --chart-2: #c9508f;
+  --chart-3: #a189ec;
+  --chart-4: #c98f12;
+  --chart-5: #1c9dbd;
+}
